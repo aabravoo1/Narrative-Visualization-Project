@@ -28,9 +28,12 @@ button { font: inherit; cursor: pointer; }
 /* annotation title (d3-annotation) */
 .annotation-note-title { font-weight: bold; }
 
-/* tooltip: follows the cursor, so it must be positioned */
+/* tooltip: follows the cursor, so it must be positioned.
+   pointer-events:none stops it from stealing the hover from the bars. */
 .tooltip {
   position: fixed;
+  pointer-events: none;
+  z-index: 10;
   background: #222;
   color: #fff;
   padding: 8px;

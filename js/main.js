@@ -92,7 +92,7 @@ function drawChart(scene) {
       .attr("x", d => x(d[0]))
       .attr("width", d => x(d[1]) - x(d[0]))
       .attr("height", y.bandwidth())
-      .on("", (event, d) => showTooltip(event, d, scene))
+      .on("mouseover", (event, d) => showTooltip(event, d, scene))
       .on("mousemove", moveTooltip)
       .on("mouseout", hideTooltip);
 

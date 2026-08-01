@@ -1,0 +1,82 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - 'heading "Unique & at Risk: Mexico''s Animals by State" [level=1] [ref=e3]'
+    - paragraph [ref=e4]: How many animal species live in each Mexican state, how many exist only in Mexico, and how many of those are at risk. Broken down by group.
+  - navigation [ref=e5]:
+    - button "← Back" [disabled] [ref=e6] [cursor=pointer]
+    - text: Scene 1 of 3
+    - button "Next →" [ref=e7] [cursor=pointer]
+  - main [ref=e8]:
+    - heading "1 - How many species live in each state?" [level=2] [ref=e18]
+    - paragraph [ref=e19]: Each bar is a Mexican state, split by taxonomic group.
+    - generic [ref=e20]:
+      - generic [ref=e21]: Amphibians
+      - generic [ref=e23]: Reptiles
+      - generic [ref=e25]: Birds
+      - generic [ref=e27]: Mammals
+    - img "Stacked bar chart of animals per state" [ref=e9]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e32]: "0"
+          - generic [ref=e34]: "500"
+          - generic [ref=e36]: 1,000
+          - generic [ref=e38]: 1,500
+          - generic [ref=e40]: 2,000
+          - generic [ref=e42]: 2,500
+        - generic [ref=e44]:
+          - generic [ref=e46]: Oaxaca
+          - generic [ref=e48]: Chiapas
+          - generic [ref=e50]: Veracruz
+          - generic [ref=e52]: Jalisco
+          - generic [ref=e54]: Guerrero
+          - generic [ref=e56]: Sonora
+          - generic [ref=e58]: Tamaulipas
+          - generic [ref=e60]: Michoacan
+          - generic [ref=e62]: Sinaloa
+          - generic [ref=e64]: Puebla
+          - generic [ref=e66]: San Luis Potosi
+          - generic [ref=e68]: Nayarit
+          - generic [ref=e70]: Chihuahua
+          - generic [ref=e72]: Baja California
+          - generic [ref=e74]: Durango
+          - generic [ref=e76]: Estado de Mexico
+          - generic [ref=e78]: Quintana Roo
+          - generic [ref=e80]: Nuevo Leon
+          - generic [ref=e82]: Zacatecas
+          - generic [ref=e84]: Hidalgo
+          - generic [ref=e86]: Campeche
+          - generic [ref=e88]: Baja California Sur
+          - generic [ref=e90]: Coahuila
+          - generic [ref=e92]: Yucatan
+          - generic [ref=e94]: Morelos
+          - generic [ref=e96]: Tabasco
+          - generic [ref=e98]: Colima
+          - generic [ref=e100]: Queretaro
+          - generic [ref=e102]: Ciudad de Mexico
+          - generic [ref=e104]: Guanajuato
+          - generic [ref=e106]: Aguascalientes
+          - generic [ref=e108]: Tlaxcala
+        - generic [ref=e110]: Distinct species
+        - generic [ref=e244]:
+          - generic [ref=e249]:
+            - generic [ref=e251]: the most of any state,leading all four groups
+            - generic [ref=e252]: "Oaxaca: 2672"
+          - generic [ref=e257]:
+            - generic [ref=e259]: Oaxaca, Chiapas, Veracruzlead in species count, allsouthern states
+            - generic [ref=e260]: Southern Mexico leads inbiodiversity
+        - generic [ref=e265]:
+          - generic [ref=e267]: birds are 60% of all speciesrecorded nationwide
+          - generic [ref=e268]: Birds dominate
+    - paragraph [ref=e10]: "Tip: hover over any bar segment to see the exact numbers."
+  - contentinfo [ref=e11]:
+    - paragraph [ref=e12]: "Data: CONABIO. Sistema Nacional de Informacion sobre Biodiversidad (SNIB), registros de ejemplares. Counts are distinct species per state (deduped on the valid species name). Endemic = classified \"Endemica\" (found only in Mexico)."
+    - paragraph [ref=e13]:
+      - text: "At-risk = endemic species listed under NOM-059-SEMARNAT, which defines four risk categories:"
+      - strong [ref=e14]: P
+      - text: "- in danger of extinction (En peligro de extincion);"
+      - strong [ref=e15]: E
+      - text: "- probably extinct in the wild (Probablemente extinta en el medio silvestre);"
+      - strong [ref=e16]: A
+      - text: "- threatened (Amenazada); and"
+      - strong [ref=e17]: Pr
+      - text: "- subject to special protection (Sujeta a proteccion especial). A species counts as at-risk if it falls in any of these four."
