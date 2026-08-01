@@ -1,0 +1,40 @@
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 { font-size: 24px; }
+#subtitle, #sceneDesc, #sceneLabel { color: #555; }
+
+/* controls / trigger */
+#controls { margin: 16px 0; }
+button { font: inherit; cursor: pointer; }
+
+/* legend */
+#legend { margin: 6px 0; }
+#legend span { margin-right: 14px; }
+#legend .swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+}
+
+/* chart */
+#chart { width: 100%; height: auto; }
+.hint { color: #777; }
+
+/* annotation title (d3-annotation) */
+.annotation-note-title { font-weight: bold; }
+
+/* tooltip: follows the cursor, so it must be positioned */
+.tooltip {
+  position: fixed;
+  background: #222;
+  color: #fff;
+  padding: 8px;
+}
+
+/* footer */
+.cite { font-size: 12px; color: #777; }

@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# editor
+.vscode/
+.idea/
+
+# node (only used for local verification, not part of the site)
+node_modules/
+
+# python
+__pycache__/
+*.pyc

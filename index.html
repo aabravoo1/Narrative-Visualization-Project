@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mexico's Animals: A Narrative Visualization</title>
+
+  <!-- Allowed libraries only: D3 and d3-annotation -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-svg-annotation@2.5.1/d3-annotation.min.js"></script>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Unique &amp; at Risk: Mexico's Animals by State</h1>
+    <p id="subtitle">How many animal species live in each Mexican state, how many exist
+      only in Mexico, and how many of those are at risk. Broken down by group.</p>
+  </header>
+
+  <!-- Trigger: scene navigation -->
+  <nav id="controls">
+    <button id="backBtn" disabled>&larr; Back</button>
+    <span id="sceneLabel"></span>
+    <button id="nextBtn">Next &rarr;</button>
+  </nav>
+
+  <main>
+    <h2 id="sceneTitle"></h2>
+    <p id="sceneDesc"></p>
+
+    <!-- legend for the taxonomic groups (consistent colors across scenes) -->
+    <div id="legend"></div>
+
+    <svg id="chart" role="img" aria-label="Stacked bar chart of animals per state"></svg>
+    <p class="hint">Tip: hover over any bar segment to see the exact numbers.</p>
+  </main>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <footer>
+    <p class="cite">
+      Data: CONABIO. Sistema Nacional de Informacion sobre Biodiversidad (SNIB),
+      registros de ejemplares. Counts are distinct species per state (deduped on the
+      valid species name). Endemic = classified "Endemica" (found only in Mexico).
+    </p>
+    <p class="cite">
+      At-risk = endemic species listed under NOM-059-SEMARNAT, which defines four
+      risk categories: <strong>P</strong> - in danger of extinction (En peligro de
+      extincion); <strong>E</strong> - probably extinct in the wild (Probablemente
+      extinta en el medio silvestre); <strong>A</strong> - threatened (Amenazada);
+      and <strong>Pr</strong> - subject to special protection (Sujeta a proteccion
+      especial). A species counts as at-risk if it falls in any of these four.
+    </p>
+  </footer>
+
+  <script src="js/scenes.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,706 @@
+[
+ {
+  "state_code": "01",
+  "state_name": "Aguascalientes",
+  "species": {
+   "amphibians": 23,
+   "reptiles": 97,
+   "birds": 404,
+   "mammals": 135
+  },
+  "endemic": {
+   "amphibians": 10,
+   "reptiles": 36,
+   "birds": 13,
+   "mammals": 13
+  },
+  "threatened": {
+   "amphibians": 6,
+   "reptiles": 18,
+   "birds": 2,
+   "mammals": 2
+  }
+ },
+ {
+  "state_code": "02",
+  "state_name": "Baja California",
+  "species": {
+   "amphibians": 29,
+   "reptiles": 183,
+   "birds": 881,
+   "mammals": 314
+  },
+  "endemic": {
+   "amphibians": 4,
+   "reptiles": 37,
+   "birds": 24,
+   "mammals": 28
+  },
+  "threatened": {
+   "amphibians": 2,
+   "reptiles": 23,
+   "birds": 19,
+   "mammals": 15
+  }
+ },
+ {
+  "state_code": "03",
+  "state_name": "Baja California Sur",
+  "species": {
+   "amphibians": 20,
+   "reptiles": 173,
+   "birds": 794,
+   "mammals": 250
+  },
+  "endemic": {
+   "amphibians": 4,
+   "reptiles": 47,
+   "birds": 26,
+   "mammals": 29
+  },
+  "threatened": {
+   "amphibians": 1,
+   "reptiles": 26,
+   "birds": 21,
+   "mammals": 17
+  }
+ },
+ {
+  "state_code": "04",
+  "state_name": "Campeche",
+  "species": {
+   "amphibians": 37,
+   "reptiles": 172,
+   "birds": 803,
+   "mammals": 235
+  },
+  "endemic": {
+   "amphibians": 6,
+   "reptiles": 18,
+   "birds": 9,
+   "mammals": 8
+  },
+  "threatened": {
+   "amphibians": 2,
+   "reptiles": 8,
+   "birds": 3,
+   "mammals": 1
+  }
+ },
+ {
+  "state_code": "05",
+  "state_name": "Coahuila",
+  "species": {
+   "amphibians": 34,
+   "reptiles": 246,
+   "birds": 687,
+   "mammals": 264
+  },
+  "endemic": {
+   "amphibians": 10,
+   "reptiles": 51,
+   "birds": 14,
+   "mammals": 31
+  },
+  "threatened": {
+   "amphibians": 4,
+   "reptiles": 18,
+   "birds": 6,
+   "mammals": 5
+  }
+ },
+ {
+  "state_code": "06",
+  "state_name": "Colima",
+  "species": {
+   "amphibians": 51,
+   "reptiles": 180,
+   "birds": 680,
+   "mammals": 237
+  },
+  "endemic": {
+   "amphibians": 33,
+   "reptiles": 87,
+   "birds": 53,
+   "mammals": 45
+  },
+  "threatened": {
+   "amphibians": 14,
+   "reptiles": 44,
+   "birds": 16,
+   "mammals": 9
+  }
+ },
+ {
+  "state_code": "07",
+  "state_name": "Chiapas",
+  "species": {
+   "amphibians": 146,
+   "reptiles": 415,
+   "birds": 1475,
+   "mammals": 459
+  },
+  "endemic": {
+   "amphibians": 49,
+   "reptiles": 86,
+   "birds": 40,
+   "mammals": 54
+  },
+  "threatened": {
+   "amphibians": 26,
+   "reptiles": 48,
+   "birds": 18,
+   "mammals": 15
+  }
+ },
+ {
+  "state_code": "08",
+  "state_name": "Chihuahua",
+  "species": {
+   "amphibians": 51,
+   "reptiles": 297,
+   "birds": 810,
+   "mammals": 324
+  },
+  "endemic": {
+   "amphibians": 18,
+   "reptiles": 65,
+   "birds": 34,
+   "mammals": 34
+  },
+  "threatened": {
+   "amphibians": 8,
+   "reptiles": 27,
+   "birds": 12,
+   "mammals": 7
+  }
+ },
+ {
+  "state_code": "09",
+  "state_name": "Ciudad de Mexico",
+  "species": {
+   "amphibians": 38,
+   "reptiles": 157,
+   "birds": 732,
+   "mammals": 170
+  },
+  "endemic": {
+   "amphibians": 24,
+   "reptiles": 63,
+   "birds": 40,
+   "mammals": 38
+  },
+  "threatened": {
+   "amphibians": 12,
+   "reptiles": 27,
+   "birds": 13,
+   "mammals": 11
+  }
+ },
+ {
+  "state_code": "10",
+  "state_name": "Durango",
+  "species": {
+   "amphibians": 53,
+   "reptiles": 247,
+   "birds": 756,
+   "mammals": 331
+  },
+  "endemic": {
+   "amphibians": 26,
+   "reptiles": 76,
+   "birds": 42,
+   "mammals": 54
+  },
+  "threatened": {
+   "amphibians": 9,
+   "reptiles": 26,
+   "birds": 13,
+   "mammals": 10
+  }
+ },
+ {
+  "state_code": "11",
+  "state_name": "Guanajuato",
+  "species": {
+   "amphibians": 34,
+   "reptiles": 165,
+   "birds": 622,
+   "mammals": 190
+  },
+  "endemic": {
+   "amphibians": 17,
+   "reptiles": 66,
+   "birds": 36,
+   "mammals": 26
+  },
+  "threatened": {
+   "amphibians": 9,
+   "reptiles": 30,
+   "birds": 9,
+   "mammals": 3
+  }
+ },
+ {
+  "state_code": "12",
+  "state_name": "Guerrero",
+  "species": {
+   "amphibians": 111,
+   "reptiles": 333,
+   "birds": 1025,
+   "mammals": 304
+  },
+  "endemic": {
+   "amphibians": 77,
+   "reptiles": 162,
+   "birds": 65,
+   "mammals": 59
+  },
+  "threatened": {
+   "amphibians": 37,
+   "reptiles": 81,
+   "birds": 25,
+   "mammals": 13
+  }
+ },
+ {
+  "state_code": "13",
+  "state_name": "Hidalgo",
+  "species": {
+   "amphibians": 75,
+   "reptiles": 212,
+   "birds": 693,
+   "mammals": 271
+  },
+  "endemic": {
+   "amphibians": 44,
+   "reptiles": 83,
+   "birds": 22,
+   "mammals": 45
+  },
+  "threatened": {
+   "amphibians": 32,
+   "reptiles": 41,
+   "birds": 6,
+   "mammals": 12
+  }
+ },
+ {
+  "state_code": "14",
+  "state_name": "Jalisco",
+  "species": {
+   "amphibians": 82,
+   "reptiles": 336,
+   "birds": 1061,
+   "mammals": 387
+  },
+  "endemic": {
+   "amphibians": 51,
+   "reptiles": 152,
+   "birds": 65,
+   "mammals": 78
+  },
+  "threatened": {
+   "amphibians": 23,
+   "reptiles": 81,
+   "birds": 24,
+   "mammals": 17
+  }
+ },
+ {
+  "state_code": "15",
+  "state_name": "Estado de Mexico",
+  "species": {
+   "amphibians": 76,
+   "reptiles": 205,
+   "birds": 798,
+   "mammals": 277
+  },
+  "endemic": {
+   "amphibians": 49,
+   "reptiles": 93,
+   "birds": 56,
+   "mammals": 58
+  },
+  "threatened": {
+   "amphibians": 29,
+   "reptiles": 42,
+   "birds": 19,
+   "mammals": 13
+  }
+ },
+ {
+  "state_code": "16",
+  "state_name": "Michoacan",
+  "species": {
+   "amphibians": 73,
+   "reptiles": 277,
+   "birds": 962,
+   "mammals": 331
+  },
+  "endemic": {
+   "amphibians": 49,
+   "reptiles": 140,
+   "birds": 62,
+   "mammals": 66
+  },
+  "threatened": {
+   "amphibians": 24,
+   "reptiles": 70,
+   "birds": 22,
+   "mammals": 17
+  }
+ },
+ {
+  "state_code": "17",
+  "state_name": "Morelos",
+  "species": {
+   "amphibians": 55,
+   "reptiles": 191,
+   "birds": 712,
+   "mammals": 213
+  },
+  "endemic": {
+   "amphibians": 35,
+   "reptiles": 91,
+   "birds": 49,
+   "mammals": 44
+  },
+  "threatened": {
+   "amphibians": 16,
+   "reptiles": 43,
+   "birds": 14,
+   "mammals": 6
+  }
+ },
+ {
+  "state_code": "18",
+  "state_name": "Nayarit",
+  "species": {
+   "amphibians": 61,
+   "reptiles": 213,
+   "birds": 961,
+   "mammals": 255
+  },
+  "endemic": {
+   "amphibians": 32,
+   "reptiles": 96,
+   "birds": 57,
+   "mammals": 44
+  },
+  "threatened": {
+   "amphibians": 13,
+   "reptiles": 38,
+   "birds": 22,
+   "mammals": 8
+  }
+ },
+ {
+  "state_code": "19",
+  "state_name": "Nuevo Leon",
+  "species": {
+   "amphibians": 38,
+   "reptiles": 230,
+   "birds": 772,
+   "mammals": 254
+  },
+  "endemic": {
+   "amphibians": 12,
+   "reptiles": 54,
+   "birds": 20,
+   "mammals": 27
+  },
+  "threatened": {
+   "amphibians": 6,
+   "reptiles": 21,
+   "birds": 7,
+   "mammals": 6
+  }
+ },
+ {
+  "state_code": "20",
+  "state_name": "Oaxaca",
+  "species": {
+   "amphibians": 199,
+   "reptiles": 503,
+   "birds": 1475,
+   "mammals": 495
+  },
+  "endemic": {
+   "amphibians": 138,
+   "reptiles": 211,
+   "birds": 76,
+   "mammals": 118
+  },
+  "threatened": {
+   "amphibians": 74,
+   "reptiles": 120,
+   "birds": 31,
+   "mammals": 29
+  }
+ },
+ {
+  "state_code": "21",
+  "state_name": "Puebla",
+  "species": {
+   "amphibians": 109,
+   "reptiles": 275,
+   "birds": 844,
+   "mammals": 325
+  },
+  "endemic": {
+   "amphibians": 70,
+   "reptiles": 117,
+   "birds": 53,
+   "mammals": 72
+  },
+  "threatened": {
+   "amphibians": 39,
+   "reptiles": 56,
+   "birds": 18,
+   "mammals": 18
+  }
+ },
+ {
+  "state_code": "22",
+  "state_name": "Queretaro",
+  "species": {
+   "amphibians": 52,
+   "reptiles": 184,
+   "birds": 668,
+   "mammals": 210
+  },
+  "endemic": {
+   "amphibians": 27,
+   "reptiles": 73,
+   "birds": 27,
+   "mammals": 29
+  },
+  "threatened": {
+   "amphibians": 18,
+   "reptiles": 34,
+   "birds": 7,
+   "mammals": 6
+  }
+ },
+ {
+  "state_code": "23",
+  "state_name": "Quintana Roo",
+  "species": {
+   "amphibians": 36,
+   "reptiles": 196,
+   "birds": 878,
+   "mammals": 224
+  },
+  "endemic": {
+   "amphibians": 4,
+   "reptiles": 24,
+   "birds": 15,
+   "mammals": 16
+  },
+  "threatened": {
+   "amphibians": 2,
+   "reptiles": 13,
+   "birds": 8,
+   "mammals": 6
+  }
+ },
+ {
+  "state_code": "24",
+  "state_name": "San Luis Potosi",
+  "species": {
+   "amphibians": 68,
+   "reptiles": 273,
+   "birds": 862,
+   "mammals": 327
+  },
+  "endemic": {
+   "amphibians": 30,
+   "reptiles": 81,
+   "birds": 24,
+   "mammals": 45
+  },
+  "threatened": {
+   "amphibians": 19,
+   "reptiles": 38,
+   "birds": 9,
+   "mammals": 7
+  }
+ },
+ {
+  "state_code": "25",
+  "state_name": "Sinaloa",
+  "species": {
+   "amphibians": 62,
+   "reptiles": 242,
+   "birds": 994,
+   "mammals": 258
+  },
+  "endemic": {
+   "amphibians": 31,
+   "reptiles": 91,
+   "birds": 50,
+   "mammals": 33
+  },
+  "threatened": {
+   "amphibians": 11,
+   "reptiles": 40,
+   "birds": 16,
+   "mammals": 4
+  }
+ },
+ {
+  "state_code": "26",
+  "state_name": "Sonora",
+  "species": {
+   "amphibians": 50,
+   "reptiles": 316,
+   "birds": 1048,
+   "mammals": 327
+  },
+  "endemic": {
+   "amphibians": 20,
+   "reptiles": 73,
+   "birds": 40,
+   "mammals": 26
+  },
+  "threatened": {
+   "amphibians": 7,
+   "reptiles": 27,
+   "birds": 17,
+   "mammals": 8
+  }
+ },
+ {
+  "state_code": "27",
+  "state_name": "Tabasco",
+  "species": {
+   "amphibians": 51,
+   "reptiles": 154,
+   "birds": 734,
+   "mammals": 219
+  },
+  "endemic": {
+   "amphibians": 15,
+   "reptiles": 16,
+   "birds": 7,
+   "mammals": 10
+  },
+  "threatened": {
+   "amphibians": 7,
+   "reptiles": 8,
+   "birds": 3,
+   "mammals": 1
+  }
+ },
+ {
+  "state_code": "28",
+  "state_name": "Tamaulipas",
+  "species": {
+   "amphibians": 65,
+   "reptiles": 237,
+   "birds": 1034,
+   "mammals": 327
+  },
+  "endemic": {
+   "amphibians": 26,
+   "reptiles": 58,
+   "birds": 27,
+   "mammals": 30
+  },
+  "threatened": {
+   "amphibians": 18,
+   "reptiles": 28,
+   "birds": 11,
+   "mammals": 5
+  }
+ },
+ {
+  "state_code": "29",
+  "state_name": "Tlaxcala",
+  "species": {
+   "amphibians": 27,
+   "reptiles": 61,
+   "birds": 412,
+   "mammals": 127
+  },
+  "endemic": {
+   "amphibians": 20,
+   "reptiles": 34,
+   "birds": 20,
+   "mammals": 29
+  },
+  "threatened": {
+   "amphibians": 11,
+   "reptiles": 15,
+   "birds": 3,
+   "mammals": 6
+  }
+ },
+ {
+  "state_code": "30",
+  "state_name": "Veracruz",
+  "species": {
+   "amphibians": 141,
+   "reptiles": 410,
+   "birds": 1407,
+   "mammals": 422
+  },
+  "endemic": {
+   "amphibians": 84,
+   "reptiles": 126,
+   "birds": 58,
+   "mammals": 57
+  },
+  "threatened": {
+   "amphibians": 53,
+   "reptiles": 68,
+   "birds": 28,
+   "mammals": 16
+  }
+ },
+ {
+  "state_code": "31",
+  "state_name": "Yucatan",
+  "species": {
+   "amphibians": 32,
+   "reptiles": 166,
+   "birds": 798,
+   "mammals": 223
+  },
+  "endemic": {
+   "amphibians": 4,
+   "reptiles": 17,
+   "birds": 9,
+   "mammals": 13
+  },
+  "threatened": {
+   "amphibians": 2,
+   "reptiles": 7,
+   "birds": 4,
+   "mammals": 3
+  }
+ },
+ {
+  "state_code": "32",
+  "state_name": "Zacatecas",
+  "species": {
+   "amphibians": 50,
+   "reptiles": 225,
+   "birds": 724,
+   "mammals": 262
+  },
+  "endemic": {
+   "amphibians": 19,
+   "reptiles": 73,
+   "birds": 32,
+   "mammals": 40
+  },
+  "threatened": {
+   "amphibians": 10,
+   "reptiles": 31,
+   "birds": 13,
+   "mammals": 6
+  }
+ }
+]
